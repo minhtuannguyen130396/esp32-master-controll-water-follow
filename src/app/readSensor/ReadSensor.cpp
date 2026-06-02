@@ -44,7 +44,7 @@ void ReadSensor::process4wire(){
     data.replace("(","");
     if(data != "*"){
         _dataSensor._angle = data.toInt();
-        _dataSensor._round++;
+        _dataSensor._round += 5;
         Serial.println("raw round: " + String(_dataSensor._round) + "raw angle: "+ String(_dataSensor._angle));
         this->_isLed4WireOn = true;
         _timeOnSignalLed = millis();
@@ -67,7 +67,7 @@ void ReadSensor::process3Wire(){
         _isLedOn = false;
     }
     if(signalSensor3Wire){
-        this->_dataSensor._round++;
+        this->_dataSensor._round += 5;
         _isLedOn = true;
         Serial.println("round: "+ String(_dataSensor._round));
         setHigh(LED_SIGNAL);

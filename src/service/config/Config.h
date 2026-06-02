@@ -44,7 +44,7 @@
  * OTA
  * ----------------------------------------------------------------------------------
  */
-#define VERSION "ver1.1.5"
+#define VERSION "ver1.1.6"
 #define TEST_NEW_FW 1
 #define FRE_SYNC_OTA 10
 #define DEFAULT_HEART_BEAT 100
